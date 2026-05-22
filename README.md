@@ -22,8 +22,10 @@ src/
 ├── Student.java
 ├── StudentManager.java
 └── Main.java
-How It Works
 
+
+
+How It Works:
 The program runs through a menu-driven console interface.
 Users can choose options like adding, viewing, searching, or deleting students.
 
